@@ -19,6 +19,8 @@ class SecondActivity : AppCompatActivity() {
 
         emailEditText = findViewById(R.id.emailEditText)
 
+
+
         // Q9: Restore data if it exists in savedInstanceState
         if (savedInstanceState != null) {
             savedEmail = savedInstanceState.getString("email_key")
